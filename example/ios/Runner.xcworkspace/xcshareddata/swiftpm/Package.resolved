@@ -1,0 +1,32 @@
+{
+  "pins" : [
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ThinkingDataAnalytics/ios-sdk",
+      "state" : {
+        "revision" : "e942e1931bfdb9d06f611b679df39dda84a22406",
+        "version" : "3.6.3"
+      }
+    },
+    {
+      "identity" : "tdremoteconfig-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ThinkingDataAnalytics/TDRemoteConfig-iOS-SDK.git",
+      "state" : {
+        "revision" : "a9911f044b88832187ab3b8480923e295aaeccf5",
+        "version" : "1.3.4"
+      }
+    },
+    {
+      "identity" : "thinkingdatacore-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ThinkingDataAnalytics/thinkingdatacore-ios-sdk.git",
+      "state" : {
+        "revision" : "c3270eb05ab328c00840a1a8410dfdd4c8937998",
+        "version" : "1.3.9"
+      }
+    }
+  ],
+  "version" : 2
+}

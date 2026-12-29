@@ -83,7 +83,7 @@ class TDObject {
 }
 
 class TDRemoteConfig {
-  static const _libVersion = "1.0.0";
+  static const _libVersion = "1.1.0";
 
   static const MethodChannel _channel =
       MethodChannel('thinkingdata.cn/RemoteConfig');
@@ -92,7 +92,7 @@ class TDRemoteConfig {
       EventChannel('thinkingdata.cn/RemoteConfig/event');
 
   static void enableLog(bool enableLog) {
-    _channel.invokeMethod("enableLog", true);
+    _channel.invokeMethod("enableLog", enableLog);
   }
 
   static void init(String appId, String serverUrl) {
@@ -115,11 +115,6 @@ class TDRemoteConfig {
   static void setDefaultValues(Map<String, dynamic> params, {String? appId}) {
     _channel.invokeMethod(
         "setDefaultValues", {"defaultValues": params, "appId": appId});
-  }
-
-  static void setDefaultValuesWithFile(String filePath, {String? appId}) {
-    _channel.invokeMethod(
-        "setDefaultValuesWithFile", {"filePath": filePath, "appId": appId});
   }
 
   static void clearDefaultValues({String? appId}) {

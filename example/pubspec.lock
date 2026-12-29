@@ -205,7 +205,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "1.0.0"
+    version: "1.1.0"
   term_glyph:
     dependency: transitive
     description:
@@ -226,10 +226,10 @@ packages:
     dependency: transitive
     description:
       name: thinking_analytics
-      sha256: "471ef8284ccc201cd2693c3417fa231747f6bbf3f0434aff23840a1443937ef5"
+      sha256: "4ee266951a7586a46c226c3e2824bcc8c1b578abfc0e89bfffeb8897dbb04fdd"
       url: "https://pub.flutter-io.cn"
     source: hosted
-    version: "3.3.1"
+    version: "3.4.0"
   vector_math:
     dependency: transitive
     description:

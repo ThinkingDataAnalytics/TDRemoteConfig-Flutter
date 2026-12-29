@@ -1,5 +1,5 @@
 group 'cn.thinkingdata.tdremoteconfig_flutter'
-version '1.0'
+version '1.1.0'
 
 buildscript {
     repositories {
@@ -26,7 +26,7 @@ android {
         namespace 'cn.thinkingdata.tdremoteconfig_flutter'
     }
 
-    compileSdkVersion 33
+    compileSdkVersion 34
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
@@ -38,7 +38,7 @@ android {
     }
 
     dependencies {
-        implementation 'cn.thinkingdata.android:TDRemoteConfig:1.2.5'
+        implementation 'cn.thinkingdata.android:TDRemoteConfig:1.3.3'
     }
 
     testOptions {

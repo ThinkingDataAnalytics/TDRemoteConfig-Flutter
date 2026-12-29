@@ -57,13 +57,6 @@ class _MyAppState extends State<MyApp> {
                                 style: TextStyle(fontSize: 14),
                               ),
                               onPressed: () => {setDefaultValues()})),
-                      Expanded(
-                          child: OutlinedButton(
-                              child: const Text(
-                                '设置文件默认值',
-                                style: TextStyle(fontSize: 10),
-                              ),
-                              onPressed: () => {setDefaultValuesWithFile()})),
                     ],
                   ),
                   Row(
@@ -205,10 +198,6 @@ class _MyAppState extends State<MyApp> {
         }
       ]
     });
-  }
-
-  void setDefaultValuesWithFile() {
-    TDRemoteConfig.setDefaultValuesWithFile("aaa");
   }
 
   void clearDefaultValues() {

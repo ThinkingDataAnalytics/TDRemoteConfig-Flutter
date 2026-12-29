@@ -1,4 +1,4 @@
-#import "TDRemoteConfigFlutterPlugin.h"
+#import "include/td_remote_config/TDRemoteConfigFlutterPlugin.h"
 #import <TDRemoteConfig/TDRemoteConfig.h>
 
 @interface TDRemoteConfigReceiver : NSObject
@@ -44,7 +44,7 @@ static FlutterEventSink sEventSink = nil;
 
 - (void)handleMethodCall:(FlutterMethodCall*)call result:(FlutterResult)result {
   if ([@"enableLog" isEqualToString:call.method]) {
-      bool enableLog = call.arguments;
+      BOOL enableLog = [call.arguments boolValue];
       [TDRemoteConfig enableLog:enableLog];
       result(nil);
   }else if([@"initWithConfig" isEqualToString:call.method]){
@@ -60,9 +60,6 @@ static FlutterEventSink sEventSink = nil;
       result(nil);
   }else if([@"setDefaultValues" isEqualToString:call.method]){
       [TDRemoteConfig setDefaultValues:call.arguments[@"defaultValues"] appId:call.arguments[@"appId"]];
-      result(nil);
-  }else if([@"setDefaultValuesWithFile" isEqualToString:call.method]){
-      [TDRemoteConfig setDefaultValuesWithJsonFile:call.arguments[@"defaultValues"] appId:call.arguments[@"appId"]];
       result(nil);
   }else if([@"clearDefaultValues" isEqualToString:call.method]){
       [TDRemoteConfig clearDefaultValuesWithAppId:call.arguments[@"appId"]];
@@ -118,10 +115,7 @@ static FlutterEventSink sEventSink = nil;
               return;
           }else if ([@"bool" isEqualToString:type]) {
               NSNumber *numberValue = [tdObject numberValue];
-              if (numberValue) {
-                  result(numberValue);
-              }
-              result(@NO);
+              result(@(numberValue.boolValue));
               return;
           }else if ([@"object" isEqualToString:type]) {
               result([tdObject objectValue]);

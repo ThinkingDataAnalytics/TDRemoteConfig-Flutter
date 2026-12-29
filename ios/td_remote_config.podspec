@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'td_remote_config'
-  s.version          = '1.0.0'
+  s.version          = '1.1.0'
   s.summary          = 'Thinking RemoteConfig Flutter plugin'
   s.description      = <<-DESC
 Official Thinking RemoteConfig Flutter plugin. Used to get remote config data from Thinking Analytics.
@@ -13,10 +13,10 @@ Official Thinking RemoteConfig Flutter plugin. Used to get remote config data fr
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'ThinkingData' => 'sdk@thinkingdata.cn' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'td_remote_config/Sources/td_remote_config/**/*.{h,m}'
+  s.public_header_files = 'td_remote_config/Sources/td_remote_config/include/**/*.h'
   s.dependency 'Flutter'
-  s.dependency 'TDRemoteConfig', '1.2.1'
+  s.dependency 'TDRemoteConfig', '1.3.4'
   s.platform = :ios, '9.0'
 
   # Flutter.framework does not contain a i386 slice.

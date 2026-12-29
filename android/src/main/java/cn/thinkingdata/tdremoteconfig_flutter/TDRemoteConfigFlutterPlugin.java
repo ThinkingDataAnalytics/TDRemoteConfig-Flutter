@@ -83,11 +83,6 @@ public class TDRemoteConfigFlutterPlugin implements FlutterPlugin, MethodChannel
                 String appId = call.argument("appId");
                 TDRemoteConfig.setDefaultValues(extractJSONObject(defaultValues), appId);
                 result.success(null);
-            } else if ("setDefaultValuesWithFile".equals(call.method)) {
-                String filePath = call.argument("filePath");
-                String appId = call.argument("appId");
-                TDRemoteConfig.setDefaultValues(filePath, appId);
-                result.success(null);
             } else if ("clearDefaultValues".equals(call.method)) {
                 String appId = call.argument("appId");
                 TDRemoteConfig.clearDefaultValues(appId);
